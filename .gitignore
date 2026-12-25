@@ -1,0 +1,7 @@
+# Notes de travail et sauvegardes : jamais en ligne
+CONTEXTE-CLAUDE-CODE.md
+FICHE-ENTRETIEN.md
+*.sql
+*.log
+.env*
+.claude/
